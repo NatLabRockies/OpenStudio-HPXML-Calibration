@@ -44,6 +44,7 @@ repos:
         name: markdownlint
         entry: markdownlint --fix
         language: node
+        language_version: lts
         types: [markdown]
         args: [
           "--config", ".markdownlint.json"
