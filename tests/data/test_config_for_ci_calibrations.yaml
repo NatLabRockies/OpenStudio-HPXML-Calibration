@@ -26,5 +26,5 @@ value_choices:  # Genetic algorithm working space. Set multipliers to 1 if you a
   lighting_load_multiplier_choices: [0.5, 0.75, 1, 1.5, 2]
 
 utility_bill_criteria:
-  max_days_since_newest_bill: 10_000  # A big number, not something specific. Happens to be 27.4 years.
+  max_days_since_newest_bill: 15_000  # A big number so that all our test files run
   min_days_of_consumption_data: 300  # IHMH5.xml has 303 days of nat gas consumption
