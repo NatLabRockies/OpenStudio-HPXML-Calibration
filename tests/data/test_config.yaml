@@ -1,6 +1,6 @@
 genetic_algorithm:
   population_size: 16  # Each CI runner has 4 CPUs, so use a multiple of that
-  generations: 20
+  generations: 25
 
 acceptance_criteria:
   abs_error_elec_threshold: 1000  # Absolute error threshold for electricity in kWh.
